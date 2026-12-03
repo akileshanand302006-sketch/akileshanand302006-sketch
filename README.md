@@ -115,59 +115,6 @@ Adventure Plan
 
 ---
 
-## 🗺️ TripForge — Smart Adventure Trip Builder
-
-**Angular • TypeScript • Bootstrap • PostgreSQL • PostGIS • REST APIs**
-
-An advanced evolution of the travel-planning concept focused on **destination discovery, geospatial travel data, adventure planning, and interactive trip building**.
-
-TripForge is designed around a modern Angular architecture while using PostgreSQL/PostGIS for structured and location-aware travel data.
-
-### ✨ Highlights
-
-* 🗺️ Adventure destination discovery
-* 🧭 Smart trip planning
-* 📍 Geospatial travel information
-* 🏕️ Adventure-focused destination exploration
-* 🖼️ Wikimedia Commons image integration
-* 📌 Location-aware destination data
-* 🗄️ PostgreSQL database architecture
-* 🌍 PostGIS geospatial capabilities
-* 🔄 Reusable Angular components
-* 📱 Responsive interface
-* ✨ Liquid Glass UI
-* 🎨 Interactive animations and modern visual design
-
-### 🌐 API Integration
-
-```text
-Wikimedia Commons API
-        ↓
-Destination Images
-
-Google Places API
-        ↓
-Place Metadata
-```
-
-### 🏗️ Architecture
-
-```text
-Angular Frontend
-       ↓
-Angular Services
-       ↓
-REST / API Layer
-       ↓
-PostgreSQL
-       ↓
-PostGIS
-       ↓
-Geospatial Travel Data
-```
-
----
-
 ## 🏥 Smart Hospital Bed Management System
 
 **8086 Assembly • EMU8086 • PHP • JavaScript • HTML • CSS • MySQL**
