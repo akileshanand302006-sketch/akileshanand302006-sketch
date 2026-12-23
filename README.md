@@ -1,584 +1,576 @@
-# 👋 Hi, I'm Akilesh A
 
-<p align="center">
-  <strong>MSc Software Systems Student • Developer • Problem Solver • Continuous Learner</strong>
-</p>
+<!-- ========================================================= -->
+<!-- AKILESH A | PREMIUM GITHUB PROFILE                         -->
+<!-- OBSIDIAN LUXURY × CHAMPAGNE GOLD                           -->
+<!-- ========================================================= -->
 
-<p align="center">
-  I build practical software that connects <strong>applications, data, systems, and real-world problems.</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://akilesha-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/🚀%20EXPLORE%20MY%20PORTFOLIO-2563EB?style=for-the-badge&labelColor=0F172A" alt="Explore Portfolio"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/akileshanand302006-sketch">
-    <img src="https://img.shields.io/badge/💻%20VIEW%20GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub"/>
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:08090C,35:15171C,70:30271D,100:A98555&text=AKILESH%20A&fontColor=F1EEE7&fontSize=68&fontAlignY=37&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20%7C%20AI%2FML&descSize=15&descAlignY=59&animation=fadeIn&stroke=D6B779&strokeWidth=1" width="100%" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/akilesh-a-37444a320">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:akileshanand302006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=2800&pause=900&color=D6B779&center=true&vCenter=true&width=850&height=55&lines=Integrated+M.Sc.+Software+Systems+%40+CIT;Aspiring+Software+Development+Engineer;Full-Stack+Developer+%7C+AI%2FML+Enthusiast;Building+Intelligent+%26+Scalable+Applications;Exploring+Distributed+Systems+%26+Computer+Vision;Learn.+Engineer.+Experiment.+Build." alt="Animated introduction" />
 
----
+<br/>
 
-## 🧑‍💻 About Me
+<a href="https://akilesha-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-D6B779?style=for-the-badge&labelColor=090A0D&logo=googlechrome&logoColor=D6B779" />
+</a>
+<a href="https://github.com/akileshanand302006-sketch?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-CED2D8?style=for-the-badge&labelColor=090A0D&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="https://www.linkedin.com/in/akilesh-a-37444a320">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-6C9B83?style=for-the-badge&labelColor=090A0D&logo=linkedin&logoColor=FFFFFF" />
+</a>
 
-🎓 **MSc Software Systems Student** at **Coimbatore Institute of Technology**
+<br/><br/>
 
-💻 Passionate about building **software applications, full-stack systems, data-driven solutions, and intelligent applications**
+<img src="https://img.shields.io/badge/EDUCATION-INTEGRATED_M.SC.-D6B779?style=flat-square&labelColor=17191E" />
+<img src="https://img.shields.io/badge/INSTITUTION-COIMBATORE_INSTITUTE_OF_TECHNOLOGY-CED2D8?style=flat-square&labelColor=17191E" />
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE_ENGINEERING-6C9B83?style=flat-square&labelColor=17191E" />
 
-🧠 Interested in **Software Development, Machine Learning, Data Science, Computer Vision & Systems Programming**
+<br/><br/>
 
-⚡ Comfortable working across the stack — from **frontend interfaces and REST APIs to databases and low-level system logic**
+<i>Engineering ideas into intelligent systems, meaningful applications and exceptional digital experiences.</i>
 
-🔧 I enjoy understanding how things work internally, experimenting with new technologies, debugging problems, and turning ideas into working products.
-
-🚀 Currently focused on strengthening my skills for **Software Development, Full-Stack, Data & ML opportunities**
-
-> **Learn → Build → Break → Debug → Improve → Ship**
+</div>
 
 ---
 
-# 🚀 Projects
+## ◈ 01 — ABOUT ME
 
-## 💰 FinvisIQ — Personal Finance Intelligence Platform
+Hello! I'm **Akilesh A**, a third-year Integrated M.Sc. Software Systems student at **Coimbatore Institute of Technology (CIT), India (2024–2029).**
 
-**Java • JavaFX • MySQL • CSS • Java Collections**
+I'm passionate about software engineering and enjoy exploring how technology can solve practical problems through well-designed applications, intelligent systems and efficient architectures.
 
-A desktop financial management application designed to help users understand their **income, expenses, financial goals and investment planning**.
+My experience spans full-stack development, machine learning, computer vision, database-driven applications, networking and interactive frontend engineering.
 
-### ✨ Highlights
+I enjoy working across the entire development process:
 
-* 💵 Income & expense management
-* 📊 Financial analytics and visual reports
-* 🎯 Financial goals and progress tracking
-* 💹 SIP calculator and investment planning
-* 🤖 Rule-based financial recommendations
-* ⚠️ Spending and balance alerts
-* 🔐 Authentication and user management
-* 🗄️ MySQL database integration
-* 📈 Interactive charts and financial visualization
+- Understanding problems and translating them into technical solutions.
+- Designing application architecture and database structures.
+- Developing responsive frontend experiences and backend services.
+- Experimenting with machine learning and intelligent automation.
+- Exploring networking, concurrency and low-level computing.
+- Debugging, optimizing and continuously improving implementations.
 
-### 🧠 Data Structures Used
+### Areas of Interest
 
-```text
-ArrayList   → Transaction Management
-HashMap     → Fast Data Lookup
-LinkedList  → Sequential Data Handling
-TreeMap     → Ordered Financial Data
-```
+| Domain | Engineering Interests |
+|:---|:---|
+| Software Engineering | DSA, OOP, System Design, Software Architecture |
+| Full-Stack Development | React, Angular, Node.js, Java, Spring Boot |
+| Artificial Intelligence | Machine Learning, NLP, OCR, Computer Vision |
+| Data Science | Data Processing, Feature Engineering, Predictive Analytics |
+| Systems Engineering | Networking, TCP/UDP, Asynchronous Programming |
+| Creative Development | Three.js, WebGL, Interactive UI, Motion Design |
 
----
+<div align="center">
 
-## 🧭 RouteVeda — Intelligent Travel Discovery & Adventure Planner
+**UNDERSTAND THE PROBLEM · ENGINEER THE SOLUTION · BUILD WITH PURPOSE**
 
-**Angular • TypeScript • Bootstrap • HTML • CSS**
-
-A responsive trip-planning application designed to simplify **adventure-trip discovery and planning** through a structured Angular application.
-
-### ✨ Implemented Concepts
-
-* Angular Components
-* Data Binding
-* Property Binding
-* Event Binding
-* Interpolation
-* Directives
-* Routing
-* Template-driven Forms
-* Form Validation
-* Responsive UI
-* Reusable Components
-
-### 🏗️ Application Flow
-
-```text
-User
- ↓
-Destination Discovery
- ↓
-Travel Information
- ↓
-Trip Planning
- ↓
-Adventure Plan
-```
+</div>
 
 ---
 
-## 🏥 Smart Hospital Bed Management System
+## ◈ 02 — TECHNICAL ARSENAL
 
-**8086 Assembly • EMU8086 • PHP • JavaScript • HTML • CSS • MySQL**
-
-A resource-management system designed to optimize hospital bed allocation using **8086 Assembly as the core allocation engine**.
-
-### ✨ Highlights
-
-* 🛏️ Priority-based patient admission
-* 🚨 Critical / Serious / Normal patient classification
-* 🏥 ICU, Private, Semi-Private & General ward allocation
-* 🫁 Oxygen and doctor resource management
-* ⏳ Dynamic patient waiting-list management
-* 🔄 Admission and discharge workflows
-* 🧮 MEWS-based patient assessment
-* 🔗 PHP ↔ 8086 Assembly file-based communication
-* 🗄️ Database-backed patient and resource management
-
-### 🏗️ Architecture
-
-```text
-Web Interface
-      ↓
-HTML / CSS / JavaScript
-      ↓
-PHP Middleware
-      ↓
-Bridge File
-      ↓
-8086 Assembly Engine
-      ↓
-Priority-Based Processing
-      ↓
-Resource Allocation
-```
-
-### 🧠 Processing Flow
-
-```text
-Patient Registration
-        ↓
-MEWS Assessment
-        ↓
-Priority Classification
-        ↓
-Bed Availability Check
-        ↓
-Ward / ICU Selection
-        ↓
-Resource Verification
-        ↓
-Admission / Waiting List
-        ↓
-Discharge
-        ↓
-Resource Release
-```
-
----
-
-## ✨ QuoteVerse — A Universe of Inspiration
-
-**React • Vite • Bootstrap • JavaScript • Axios • MySQL**
-
-A creative, interactive Single Page Application that transforms quote discovery into an immersive and personalized experience through modern UI, smart discovery features, and persistent user interactions.
-
-### ✨ Highlights
-
-* ✨ Thought of the Moment
-* 🎲 Smart Random Quote Generator
-* 🔍 Multi-attribute quote search
-* 🏷️ Category-based filtering
-* 🎭 Mood-based quote discovery
-* ❤️ Favorite quotes with persistence
-* 📖 Quote Journey & viewing history
-* ☀️ Quote of the Day
-* 🌌 Immersive Inspiration Mode
-* 📊 Live analytics and statistics
-* ⏰ Real-time date and clock
-* ☀️ Day / 🌙 Night theme system
-* ⌨️ Keyboard shortcuts
-* 📋 Copy & share functionality
-* 🔊 Read Aloud
-* 🤖 Smart Recommendations
-* 🎯 Quote Challenge & interactive quote experiences
-* 🖼️ Glassmorphism, animations and responsive premium UI
-* 🔐 Login, registration and form validation
-* 🗄️ Database-backed quote and user data management
-
-### 🏗️ Architecture
-
-```text
-React Frontend
-      ↓
-Axios API Layer
-      ↓
-Backend Services
-      ↓
-Database
-      ↓
-Quotes / Users / Favorites / History / Preferences
-```
-
----
-
-## 🤖 CertiNexus AI — Student Digital Portfolio & Certificate Intelligence Platform
-
-**React • TypeScript • Python • FastAPI • PostgreSQL • OCR • NLP • Machine Learning • Flutter**
-
-An intelligent student platform designed to transform academic certificates and achievements into **structured, searchable, and reusable digital information**.
-
-The system combines document intelligence, machine learning, certificate processing, portfolio generation, and full-stack application development.
-
-### ✨ Highlights
-
-* 📜 Certificate management
-* 🤖 AI-assisted certificate intelligence
-* 👁️ OCR-powered certificate processing
-* 🔍 Information extraction
-* 🧠 NLP-based document understanding
-* 🗂️ Structured achievement management
-* 📊 Student skill and achievement analysis
-* 🔎 Intelligent certificate search
-* 🧑‍💻 Digital portfolio generation
-* 📈 Achievement visualization
-* 🌐 Full-stack web application
-* 📱 Flutter mobile application direction
-* ✨ Modern animated UI
-* 🗄️ PostgreSQL-backed data management
-
-### 🧠 Intelligence Pipeline
-
-```text
-Certificate Upload
-       ↓
-Document Processing
-       ↓
-OCR
-       ↓
-Text Extraction
-       ↓
-NLP / ML Processing
-       ↓
-Structured Certificate Data
-       ↓
-Skill / Achievement Analysis
-       ↓
-Digital Portfolio
-```
-
-### 🏗️ Architecture
-
-```text
-React Frontend
-      ↓
-API Layer
-      ↓
-FastAPI Backend
-      ↓
-Intelligence Layer
-   ↙          ↘
- OCR        NLP / ML
-   ↘          ↙
-    PostgreSQL
-         ↓
-Student Intelligence
-```
-
----
-
-## 🚗 VeloPulseAI — Predictive Maintenance & Real-Time Telematics
-
-**Machine Learning • Data Analytics • Real-Time Telematics**
-
-An intelligent vehicle-monitoring concept focused on combining **real-time telematics data and machine learning** to identify vehicle conditions, detect potential maintenance requirements, and support proactive decision-making.
-
-### ✨ Highlights
-
-* 🚗 Real-time vehicle monitoring
-* 📡 Telematics data processing
-* 📊 Vehicle performance analytics
-* 🤖 Predictive maintenance
-* ⚠️ Potential fault detection
-* 📈 Vehicle health insights
-* 🔍 Data-driven maintenance analysis
-* 🧠 Machine learning integration
-* ⏱️ Real-time-oriented processing
-
-### 🧠 Intelligence Pipeline
-
-```text
-Vehicle / Telematics Data
-          ↓
-      Data Processing
-          ↓
-      Feature Extraction
-          ↓
-       ML Model
-          ↓
-   Vehicle Health Analysis
-          ↓
- Maintenance Prediction
-          ↓
-        Alert
-```
-
----
-
-## 🔄 Token Exchange System
-
-**Web Development • Database Management • Application Logic**
-
-A token-oriented application concept focused on managing **users, tokens, exchanges, validation, and transaction records** through a structured software workflow.
-
-### ✨ Core Concepts
-
-* 🔄 Token exchange workflow
-* 👤 User management
-* 💳 Transaction-oriented processing
-* 📊 Transaction records
-* 🗄️ Persistent data storage
-* 🔐 Application-level validation
-* 📋 Structured transaction management
-
-### 🏗️ System Flow
-
-```text
-User
- ↓
-Token Request
- ↓
-Validation
- ↓
-Exchange Processing
- ↓
-Transaction Record
- ↓
-Updated Token State
-```
-
----
-
-
-# 🧠 Computer Science Foundation
-
-I enjoy working across both **high-level application development and low-level computing concepts**.
-
-| Area               | Focus                                           |
-| ------------------ | ----------------------------------------------- |
-| 💻 Programming     | C, C++, Java, Python, JavaScript                |
-| 🌐 Web Development | React, Angular, Node.js, PHP                    |
-| 🗄️ Databases      | MySQL, MongoDB, SQLite, Oracle                  |
-| 🧠 AI / ML         | Machine Learning, Data Science, Computer Vision |
-| ⚙️ Systems         | 8086 Assembly, OS concepts, File Handling       |
-| 📚 CS Fundamentals | DSA, OOP, DBMS, OS, Networks                    |
-| 🔌 Networking      | Socket Programming, Client-Server Architecture  |
-| 🏗️ Engineering    | Software Engineering, APIs, System Design       |
-
----
-
-# 🛠️ Tech Stack
-
-### 💻 Languages
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,php"/>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,php&theme=dark" />
 </p>
 
-### 🌐 Frontend & Backend
+`Java` `Python` `C` `C++` `JavaScript` `TypeScript` `SQL` `PL/SQL` `8086 Assembly`
+
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,angular,nodejs,html,css,bootstrap"/>
+<img src="https://skillicons.dev/icons?i=react,angular,html,css,bootstrap,tailwind,vite&theme=dark" />
 </p>
 
-### 🗄️ Databases
+- React 19, Angular, TypeScript and JavaScript.
+- Responsive interfaces and reusable components.
+- Modern UI architecture and state management.
+- GSAP, ScrollTrigger and Motion.
+- Three.js, React Three Fiber and Drei.
+
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,flask&theme=dark" />
 </p>
 
-### 📊 Data & ML
+- Node.js and Express.js.
+- Java and Spring Boot.
+- Python and FastAPI.
+- REST API development and integration.
+- Authentication, JWT and backend architecture.
 
-```text
-Python
-NumPy
-Pandas
-Scikit-learn
-OpenCV
-Matplotlib
-```
-
-### 🔧 Tools & Development
+### Databases & Data Management
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,redis,firebase&theme=dark" />
+</p>
+
+`MySQL` `MongoDB Atlas` `PostgreSQL` `PostGIS` `SQLite` `SQL` `PL/SQL`
+
+### Artificial Intelligence & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,opencv&theme=dark" />
+</p>
+
+- NumPy, Pandas and Scikit-learn.
+- Supervised Learning and Classification.
+- Logistic Regression, LinearSVC and Multinomial Naive Bayes.
+- TF-IDF and NLP.
+- CRAFT Text Detection and CRNN-based OCR.
+- BiLSTM and Connectionist Temporal Classification (CTC).
+- Feature Engineering and Feature Attribution.
+- GridSearchCV and Stratified K-Fold Cross-Validation.
+- Computer Vision and Document Intelligence.
+
+### Creative & Interactive Engineering
+
+<p>
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=000"/>
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
+</p>
+
+`WebGL` `Drei` `React Bits` `ScrollTrigger` `Anime.js` `tsParticles`
+
+### Development Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,postman,docker,androidstudio&theme=dark"/>
 </p>
 
 ---
 
-# ⚙️ What I Like Building
+## ◈ 03 — FEATURED ENGINEERING PROJECTS
+
+<div align="center">
+
+<i>Building across intelligent applications, full-stack engineering, distributed systems and computer science.</i>
+
+</div>
+
+### 01. CIVIORA
+
+**AI-Powered Civic Intelligence & Urban Resilience Platform**
+
+An intelligent civic technology platform combining computer vision, geospatial intelligence and real-time communication to improve public issue reporting and urban problem management.
+
+**Key Engineering Areas**
+- AI-assisted visual issue analysis.
+- Geospatial issue mapping and visualization.
+- Real-time communication and issue tracking.
+- Civic intelligence dashboards.
+- Image-processing workflows.
+
+**Technology Stack**
+
+`React 19` `TypeScript` `Three.js` `Mapbox` `Node.js` `Socket.IO` `FastAPI` `OpenCV` `MongoDB`
+
+<div align="left">
+<a href="https://civioraai.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-D6B779?style=for-the-badge&labelColor=090A0D"/>
+</a>
+<a href="https://github.com/akileshanand302006-sketch/Civiora-AI-Powered-Civic-Intelligence-Urban-Resilience-Platform">
+<img src="https://img.shields.io/badge/SOURCE_CODE-CED2D8?style=for-the-badge&logo=github&logoColor=white&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+### 02. CERTINEXUS AI
+
+**Intelligent Student Digital Portfolio & Certificate Intelligence Platform**
+
+An academic document intelligence platform designed to transform certificates, student records and achievements into structured, searchable and reusable digital information.
+
+Developed as part of the Five-Year Integrated M.Sc. Software Systems programme — **20MSSL12 Machine Learning Lab Project**.
+
+**Key Engineering Areas**
+- CRAFT-based text detection.
+- CRNN, BiLSTM and CTC-based OCR pipeline.
+- Document classification and information extraction.
+- TF-IDF-based text representation.
+- Machine learning classification and model evaluation.
+- Rule-based entity extraction.
+- Evidence-based extraction reports.
+- Student achievement and digital portfolio management.
+
+**Technology Stack**
+
+`Python` `FastAPI` `React 19` `TypeScript` `Scikit-learn` `OpenCV` `MongoDB Atlas`
+
+<div align="left">
+<a href="https://github.com/akileshanand302006-sketch/CertiNexus-AI-Intelligent-Student-Digital-Portfolio-Certificate-Intelligence-Platform">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-D6B779?style=for-the-badge&logo=github&logoColor=090A0D&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+### 03. ROUTEVEDA
+
+**Intelligent Travel Discovery & Adventure Planner**
+
+A location-aware travel discovery and planning platform focused on simplifying destination exploration, geographical discovery and personalized adventure planning.
+
+**Key Engineering Areas**
+- Destination discovery and location-based search.
+- Interactive geographical visualization.
+- Travel itinerary organization.
+- Google Places integration.
+- Geospatial data management.
+- Full-stack application architecture.
+
+**Technology Stack**
+
+`Angular` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `PostGIS` `Google Places API`
+
+<div align="left">
+<a href="https://routeveda.netlify.app">
+<img src="https://img.shields.io/badge/LIVE_DEMO-D6B779?style=for-the-badge&labelColor=090A0D"/>
+</a>
+<a href="https://github.com/akileshanand302006-sketch/RouteVeda-Intelligent-Travel-Discovery-Adventure-Planner">
+<img src="https://img.shields.io/badge/SOURCE_CODE-CED2D8?style=for-the-badge&logo=github&logoColor=white&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+### 04. FINVISIQ
+
+**Personal Finance Intelligence Platform**
+
+A financial management application designed to bring income, expenses, budgeting, savings and investment projections into a unified experience.
+
+**Key Engineering Areas**
+- Income and expense management.
+- Financial analytics and visualization.
+- Budgeting and savings tracking.
+- SIP and investment projections.
+- JWT-based authentication.
+- Database-driven transaction management.
+
+**Technology Stack**
+
+`Java 21` `Spring Boot` `JavaFX 21` `MySQL` `JWT` `Java Collections`
+
+<div align="left">
+<a href="https://finvis.netlify.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-D6B779?style=for-the-badge&labelColor=090A0D"/>
+</a>
+<a href="https://github.com/akileshanand302006-sketch/FinvisIQ-Personal-Finance-Intelligence-Platform">
+<img src="https://img.shields.io/badge/SOURCE_CODE-CED2D8?style=for-the-badge&logo=github&logoColor=white&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+### 05. NETSYNC
+
+**Intelligent Cross-Device State Continuity & Distributed Synchronization Platform**
+
+A distributed systems exploration focused on communication, asynchronous processing and cross-device state synchronization.
+
+**Key Engineering Areas**
+- TCP and UDP communication.
+- Asynchronous server processing.
+- WebSocket-based real-time communication.
+- Cross-device state continuity.
+- Client-server architecture.
+- Session and synchronization management.
+
+**Technology Stack**
+
+`Python` `AsyncIO` `TCP/UDP` `WebSockets` `React` `Next.js` `Three.js` `PostgreSQL`
+
+<div align="left">
+<a href="https://netsync-intelligent.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-D6B779?style=for-the-badge&labelColor=090A0D"/>
+</a>
+<a href="https://github.com/akileshanand302006-sketch/NetSync-Intelligent-Cross-Device-State-Continuity-and-Distributed-Synchronization-Platform">
+<img src="https://img.shields.io/badge/SOURCE_CODE-CED2D8?style=for-the-badge&logo=github&logoColor=white&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+### 06. QUOTEVERSE
+
+**A Universe of Inspiration**
+
+A feature-rich quote discovery application combining personalized content discovery, interactive experiences and persistent user interactions.
+
+**Key Engineering Areas**
+- Intelligent quote discovery and search.
+- Mood and category-based filtering.
+- Personalized favorites and history.
+- Smart recommendations.
+- Speech-based quote reading.
+- Interactive inspiration experiences.
+- User authentication and database integration.
+
+**Technology Stack**
+
+`React` `Vite` `JavaScript` `Axios` `Node.js` `MySQL` `Web Speech API`
+
+<div align="left">
+<a href="https://github.com/akileshanand302006-sketch/QuoteVerse-A-Universe-of-Inspiration">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-D6B779?style=for-the-badge&logo=github&logoColor=090A0D&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+### 07. VELOPULSEAI
+
+**AI-Powered Vehicle Intelligence & Predictive Maintenance**
+
+A collaborative vehicle intelligence project exploring telemetry analytics, machine learning and predictive maintenance for intelligent vehicle monitoring.
+
+**Key Engineering Areas**
+- Vehicle telemetry data analysis.
+- Data preprocessing and feature engineering.
+- Machine learning-based insights.
+- Predictive maintenance workflows.
+- Vehicle health monitoring concepts.
+
+**Technology Stack**
+
+`Python` `NumPy` `Pandas` `Scikit-learn` `Machine Learning`
+
+<div align="left">
+<img src="https://img.shields.io/badge/SIH_2026-PARTICIPANT-D6B779?style=for-the-badge&labelColor=090A0D"/>
+<img src="https://img.shields.io/badge/TEAM_PROJECT-6C9B83?style=for-the-badge&labelColor=090A0D"/>
+</div>
+
+Participated in **Smart India Hackathon (SIH) 2026** with VeloPulseAI.
+
+---
+
+### 08. SMART HOSPITAL BED MANAGEMENT SYSTEM
+
+**Healthcare Resource & Bed Occupancy Management**
+
+A healthcare resource management system designed to coordinate patient admission, hospital bed allocation and ward-level resource availability using an 8086 Assembly-based allocation engine.
+
+**Key Engineering Areas**
+- Priority-based patient admission.
+- Critical, serious and normal patient classification.
+- ICU and ward allocation.
+- MEWS-based patient assessment.
+- Waiting-list management.
+- PHP-to-8086 Assembly communication.
+- Database-backed patient management.
+
+**Technology Stack**
+
+`8086 Assembly` `EMU8086` `PHP` `JavaScript` `HTML` `CSS` `MySQL` `AJAX`
+
+<div align="left">
+<a href="https://github.com/akileshanand302006-sketch/Smart-Hospital-Bed-Management-System">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-D6B779?style=for-the-badge&logo=github&logoColor=090A0D&labelColor=090A0D"/>
+</a>
+</div>
+
+---
+
+## ◈ 04 — COMPUTER SCIENCE FOUNDATIONS
+
+I enjoy understanding the concepts behind software, not just the frameworks used to build it.
+
+| Area | Concepts |
+|:---|:---|
+| DSA | Arrays, Linked Lists, Stacks, Queues, Trees, Hashing, Sorting, Searching |
+| OOP | Encapsulation, Inheritance, Polymorphism, Abstraction |
+| DBMS | Normalization, Transactions, Indexing, Joins, SQL, PL/SQL |
+| Operating Systems | CPU Scheduling, Memory Management, Virtual Memory, Page Replacement |
+| Computer Networks | TCP/IP, UDP, Socket Programming, Client-Server Architecture |
+| Systems Programming | 8086 Assembly, Interrupts, File Handling |
+| Software Engineering | SDLC, Requirements, Architecture, API Design, Testing |
+
+---
+
+## ◈ 05 — EDUCATION
+
+**Coimbatore Institute of Technology (CIT)**
+
+Integrated M.Sc. Software Systems
+
+2024 – 2029 · Coimbatore, Tamil Nadu, India
+
+Third Year · Through Fourth Semester
+
+**Academic Coursework & Interests**
+
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Database Management Systems.
+- Operating Systems.
+- Computer Networks.
+- Software Engineering.
+- Machine Learning.
+- Systems Programming.
+
+**Academic Background**
+
+| Qualification | Institution | Year | Score |
+|:---|:---|:---:|:---:|
+| Integrated M.Sc. Software Systems | Coimbatore Institute of Technology | 2024–2029 | Pursuing |
+| Class XII | Saradha Vidhyalaya Matric Hr. Sec. School | 2024 | 87% |
+| Class X | Saradha Vidhyalaya Matric Hr. Sec. School | 2022 | 88.8% |
+
+---
+
+## ◈ 06 — CERTIFICATIONS & LEARNING
+
+**Professional Learning**
+
+- Infosys Springboard — Data Structures and Algorithms Using Java.
+- Continuous exploration of Java, software engineering and machine learning.
+- Practical application development through academic and independent projects.
+
+I believe certifications are valuable when supported by practical implementation. I focus on applying concepts through projects, experimentation and problem-solving.
+
+---
+
+## ◈ 07 — CURRENT ENGINEERING FOCUS
+
+My current learning priorities are centered around becoming a stronger software engineer.
+
+| Focus Area | Learning Direction |
+|:---|:---|
+| Problem Solving | Java, DSA, LeetCode and algorithmic thinking |
+| Software Development | Clean code, OOP, design principles and architecture |
+| Full-Stack | Modern frontend, backend APIs and database integration |
+| AI / ML | OCR, NLP, Computer Vision and model evaluation |
+| Systems | Networking, concurrency and distributed systems |
+| Engineering Practices | Debugging, testing, Git and maintainable code |
+
+**My Development Philosophy**
 
 ```text
-┌──────────────────────────────────────────────┐
-│              SOFTWARE DEVELOPMENT            │
-├──────────────────────────────────────────────┤
-│                                              │
-│  🌐 Full-Stack Applications                  │
-│  📊 Data-Driven Applications                 │
-│  🤖 Machine Learning Solutions               │
-│  🧠 Intelligent Automation                   │
-│  🗄️ Database-Driven Systems                  │
-│  ⚙️ System-Level Applications                │
-│  📱 Responsive & User-Friendly Interfaces    │
-│                                              │
-└──────────────────────────────────────────────┘
+       UNDERSTAND
+            |
+            v
+          LEARN
+            |
+            v
+        EXPERIMENT
+            |
+            v
+           BUILD
+            |
+            v
+          DEBUG
+            |
+            v
+         IMPROVE
+            |
+            v
+           SHIP
 ```
 
 ---
 
-# 🔬 Systems & Core Concepts
+## ◈ 08 — GITHUB ANALYTICS
 
-### Data Structures & Algorithms
+<div align="center">
 
-`Arrays` `Linked Lists` `Stacks` `Queues` `Circular Queues` `Trees` `Hashing` `Sorting` `Searching`
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=akileshanand302006-sketch&show_icons=true&include_all_commits=true&hide_border=true&bg_color=090A0D&title_color=D6B779&icon_color=A98555&text_color=CED2D8&ring_color=D6B779" alt="GitHub statistics"/>
 
-### Operating Systems
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akileshanand302006-sketch&layout=compact&hide_border=true&bg_color=090A0D&title_color=D6B779&text_color=CED2D8" alt="Most used programming languages"/>
 
-`CPU Scheduling` `Memory Management` `Virtual Memory` `Page Replacement` `File Systems`
+<br/><br/>
 
-### Databases
+<img width="75%" src="https://streak-stats.demolab.com?user=akileshanand302006-sketch&hide_border=true&background=090A0D&ring=D6B779&fire=A98555&currStreakLabel=D6B779&sideLabels=CED2D8&dates=8B9099&currStreakNum=F1EEE7&sideNums=F1EEE7" alt="GitHub contribution streak"/>
 
-`SQL` `PL/SQL` `Normalization` `Transactions` `Triggers` `Indexes` `Joins` `Subqueries` `B+ Trees`
+</div>
 
-### Networking
+### Contribution Graph
 
-`Socket Programming` `Client-Server Architecture` `Concurrent Servers` `Network Communication`
+<div align="center">
 
-### Systems Programming
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akileshanand302006-sketch&bg_color=090A0D&color=D6B779&line=A98555&point=F1EEE7&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
-`8086 Assembly` `EMU8086` `File Handling` `Interrupts` `Low-Level Resource Management`
+</div>
 
----
+### Contribution Animation
 
-# 📈 My Development Approach
+<div align="center">
 
-```text
-              💡 IDEA
-                │
-                ▼
-           🔍 UNDERSTAND
-                │
-                ▼
-            🧠 LEARN
-                │
-                ▼
-           🛠️ EXPERIMENT
-                │
-                ▼
-             💻 BUILD
-                │
-                ▼
-           🐛 DEBUG
-                │
-                ▼
-           ⚡ OPTIMIZE
-                │
-                ▼
-             🚀 SHIP
-```
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akileshanand302006-sketch/akileshanand302006-sketch/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akileshanand302006-sketch/akileshanand302006-sketch/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/akileshanand302006-sketch/akileshanand302006-sketch/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation"/>
+</picture>
 
-> **I don't just learn technologies — I build with them.**
+</div>
 
 ---
 
-# 🌱 Currently Learning
+## ◈ 09 — BEYOND THE CODE
 
-```text
-▸ Advanced React & Modern Frontend Development
-▸ Full-Stack Application Architecture
-▸ Machine Learning & Data Science
-▸ Computer Vision
-▸ REST API Development
-▸ Database Design & Optimization
-▸ System Design
-▸ Clean & Maintainable Software Architecture
-```
+When I'm not coding, I enjoy exploring:
 
----
+- Photography and creative visual storytelling.
+- Travel, mountains and exploring new places.
+- Automotive technology, bikes and cars.
+- UI/UX design and interactive digital experiences.
+- Technology, films and continuous learning.
 
-# 🎯 What I'm Working Toward
-
-I'm continuously improving my ability to design and develop software that is:
-
-**Scalable • Maintainable • Efficient • User-Centered • Data-Driven**
-
-My goal is to become a developer who can move comfortably between:
-
-```text
-UI
- ↓
-Frontend
- ↓
-Backend
- ↓
-APIs
- ↓
-Database
- ↓
-Data / ML
- ↓
-System Logic
-```
+I believe creativity and engineering complement each other.
 
 ---
 
-# 📊 GitHub Activity
+## ◈ 10 — LET'S CONNECT
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akileshanand302006-sketch&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akileshanand302006-sketch&layout=compact&theme=transparent&hide_border=true" height="180"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=akileshanand302006-sketch&theme=transparent&hide_border=true" />
-</p>
+I'm interested in connecting with developers, engineers, recruiters and technology enthusiasts.
 
----
+Open to meaningful collaborations, software development opportunities, internships and learning experiences.
 
-# 🧩 Beyond Code
+<br/>
 
-```text
-Always Learning     │
-Passionate Developer │
-Problem Solver       │
-Team Player          │
-Focused & Driven     │
-```
+<a href="https://akilesha-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-D6B779?style=for-the-badge&logo=googlechrome&logoColor=090A0D&labelColor=090A0D"/>
+</a>
+<a href="https://www.linkedin.com/in/akilesh-a-37444a320">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/akileshanand302006-sketch">
+<img src="https://img.shields.io/badge/GITHUB-CED2D8?style=for-the-badge&logo=github&logoColor=090A0D&labelColor=090A0D"/>
+</a>
+<a href="mailto:akileshanand302006@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-I believe good software development is not only about writing code.
+<br/><br/>
 
-It is about **understanding the problem, thinking clearly, collaborating effectively, and continuously improving the solution.**
+<a href="https://akilesha-portfolio.netlify.app/">
+<strong>Explore my work, projects and engineering journey →</strong>
+</a>
 
----
+<br/><br/>
 
-# 🤝 Let's Connect
+<i>Learn continuously. Think critically. Engineer responsibly. Build meaningfully.</i>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/akilesh-a-37444a320">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:akileshanand302006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/akileshanand302006-sketch">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub"/>
-  </a>
-</p>
+<br/><br/>
 
-<p align="center">
-  <strong>Thanks for visiting my profile! ⭐</strong>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:D6B779,50:A98555,100:6C9B83" width="75%"/>
 
-<p align="center">
-  <i>Building. Learning. Solving. Improving.</i>
-</p>
+<h3>ENGINEERING IS A JOURNEY, NOT A DESTINATION.</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:090A0D,45:1C2026,100:A98555&section=footer" width="100%"/>
+
+<sub>© 2026 Akilesh A · Integrated M.Sc. Software Systems · Coimbatore Institute of Technology</sub>
+
+</div>
