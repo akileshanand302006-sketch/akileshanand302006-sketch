@@ -566,24 +566,32 @@ My current learning priorities revolve around becoming a stronger software engin
 
 ## 08. GITHUB ANALYTICS
 
+
+## 08. GITHUB ANALYTICS
+
 <div align="center">
 
-  <!-- GitHub Statistics -->
   <img
     height="175"
-    src="https://github-readme-stats.vercel.app/api?username=akileshanand302006-sketch&show_icons=true&hide_border=true&bg_color=101A18&title_color=73D6A7&icon_color=C47B55&text_color=E9E5DC&include_all_commits=true&cache_seconds=14400"
+    src="https://akilesh-github-stats.vercel.app/api?username=akileshanand302006-sketch&show_icons=true&hide_border=true&bg_color=101A18&title_color=73D6A7&icon_color=C47B55&text_color=E9E5DC&include_all_commits=true"
     alt="GitHub Statistics"
   />
 
-  <!-- Most Used Languages -->
   <img
     height="175"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=akileshanand302006-sketch&layout=compact&hide_border=true&bg_color=101A18&title_color=73D6A7&text_color=E9E5DC&cache_seconds=14400"
+    src="https://akilesh-github-stats.vercel.app/api/top-langs/?username=akileshanand302006-sketch&layout=compact&hide_border=true&bg_color=101A18&title_color=73D6A7&text_color=E9E5DC"
     alt="Most Used Languages"
   />
 
   <br/><br/>
 
+  <img
+    width="75%"
+    src="https://streak-stats.demolab.com?user=akileshanand302006-sketch&hide_border=true&background=101A18&ring=73D6A7&fire=C47B55&currStreakLabel=73D6A7&sideLabels=E9E5DC&dates=9BA69F&currStreakNum=F5F1E8&sideNums=F5F1E8"
+    alt="GitHub Contribution Streak"
+  />
+
+</div>
   <!-- Contribution Streak -->
   <img
     width="75%"
