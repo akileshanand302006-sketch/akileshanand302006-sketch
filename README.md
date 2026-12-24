@@ -566,9 +566,6 @@ My current learning priorities revolve around becoming a stronger software engin
 
 ## 08. GITHUB ANALYTICS
 
-
-## 08. GITHUB ANALYTICS
-
 <div align="center">
 
   <img
@@ -592,14 +589,7 @@ My current learning priorities revolve around becoming a stronger software engin
   />
 
 </div>
-  <!-- Contribution Streak -->
-  <img
-    width="75%"
-    src="https://streak-stats.demolab.com?user=akileshanand302006-sketch&hide_border=true&background=101A18&ring=73D6A7&fire=C47B55&currStreakLabel=73D6A7&sideLabels=E9E5DC&dates=9BA69F&currStreakNum=F5F1E8&sideNums=F5F1E8"
-    alt="GitHub Contribution Streak"
-  />
 
-</div>
 
 ### Contribution Activity
 <p align="center">
